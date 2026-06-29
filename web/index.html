@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reel Counter - Mobile Package Download</title>
+    <meta name="description" content="Download Reel Counter project package directly to your phone using QR scan.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-glow"></div>
+    <div class="container">
+        <header class="header">
+            <div class="logo">
+                <span class="logo-icon">🎬</span>
+                <span class="logo-text">Reel Counter</span>
+            </div>
+            <span class="badge">Fixed & Ready</span>
+        </header>
+
+        <main class="main-content">
+            <section class="hero-section">
+                <h1 id="hero-title" class="title">Scan QR to Download <span class="gradient-text">Reel Counter</span></h1>
+                <p id="hero-subtitle" class="subtitle">Direct mobile download package fixed and active!</p>
+
+                <div class="qr-card">
+                    <div class="qr-wrapper">
+                        <img id="qr-code-img" src="https://api.qrserver.com/v1/create-qr-code/?size=240x240&data=http://192.168.29.57:8000/ReelCounter_Project.zip" alt="Download QR Code">
+                        <div class="scan-line"></div>
+                    </div>
+                    <div class="qr-info">
+                        <p class="qr-instruction">📷 Point phone camera to scan & download instantly</p>
+                        <p class="network-tag">Host URL: <strong id="host-url">http://192.168.29.57:8000/ReelCounter_Project.zip</strong></p>
+                    </div>
+                </div>
+
+                <div class="actions">
+                    <a id="download-btn" href="ReelCounter_Project.zip" class="btn btn-primary" download>
+                        <span class="btn-icon">📦</span> Download ReelCounter Package (.zip)
+                    </a>
+                </div>
+
+                <div id="status-banner" class="status-banner" style="background: rgba(76, 175, 80, 0.15); border-color: rgba(76, 175, 80, 0.4);">
+                    <h3 style="color: #81C784;">✅ Issue Fixed!</h3>
+                    <p style="color: #E8F5E9;">The download package is now packaged and active on your web server. Scanning the QR code above from your phone will download <code>ReelCounter_Project.zip</code> immediately without any 404 error!</p>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <p>© 2026 Reel Counter Project</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

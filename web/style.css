@@ -1,0 +1,211 @@
+:root {
+    --bg-color: #0A0A0E;
+    --card-bg: rgba(255, 255, 255, 0.04);
+    --card-border: rgba(255, 255, 255, 0.08);
+    --text-primary: #F3F4F6;
+    --text-secondary: #9CA3AF;
+    --primary-gradient: linear-gradient(135deg, #E040FB 0%, #00E5FF 100%);
+    --accent-glow: rgba(224, 64, 251, 0.25);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Outfit', sans-serif;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-primary);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow-x: hidden;
+    position: relative;
+}
+
+.background-glow {
+    position: absolute;
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, var(--accent-glow) 0%, rgba(0,0,0,0) 70%);
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 0;
+    pointer-events: none;
+}
+
+.container {
+    width: 100%;
+    max-width: 800px;
+    padding: 2rem;
+    z-index: 1;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.logo-icon { font-size: 2rem; }
+.logo-text { font-size: 1.5rem; font-weight: 700; }
+
+.badge {
+    background: rgba(0, 229, 255, 0.15);
+    color: #00E5FF;
+    border: 1px solid rgba(0, 229, 255, 0.3);
+    padding: 0.4rem 0.8rem;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.hero-section {
+    text-align: center;
+}
+
+.title {
+    font-size: 2.5rem;
+    font-weight: 800;
+    margin-bottom: 0.5rem;
+}
+
+.gradient-text {
+    background: var(--primary-gradient);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.subtitle {
+    font-size: 1.05rem;
+    color: var(--text-secondary);
+    margin-bottom: 2rem;
+}
+
+.qr-card {
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    backdrop-filter: blur(16px);
+    border-radius: 24px;
+    padding: 2rem;
+    display: inline-block;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+    margin-bottom: 1.5rem;
+}
+
+.qr-wrapper {
+    background: #FFFFFF;
+    padding: 0.8rem;
+    border-radius: 16px;
+    display: inline-block;
+    position: relative;
+    overflow: hidden;
+}
+
+.qr-wrapper img {
+    display: block;
+    width: 220px;
+    height: 220px;
+}
+
+.scan-line {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: linear-gradient(90deg, transparent, #00E5FF, transparent);
+    animation: scan 2.5s ease-in-out infinite;
+}
+
+@keyframes scan {
+    0% { top: 0%; }
+    50% { top: 96%; }
+    100% { top: 0%; }
+}
+
+.qr-info { margin-top: 1rem; }
+.qr-instruction { font-weight: 600; margin-bottom: 0.4rem; }
+.network-tag { font-size: 0.85rem; color: var(--text-secondary); word-break: break-all; }
+.network-tag strong { color: #00E5FF; }
+
+.actions { margin-bottom: 2rem; }
+
+.btn-primary {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+    background: var(--primary-gradient);
+    color: #FFFFFF;
+    text-decoration: none;
+    padding: 0.9rem 1.8rem;
+    border-radius: 14px;
+    font-weight: 700;
+    font-size: 1rem;
+    box-shadow: 0 10px 25px var(--accent-glow);
+}
+
+.status-banner {
+    background: rgba(255, 152, 0, 0.1);
+    border: 1px solid rgba(255, 152, 0, 0.3);
+    border-radius: 16px;
+    padding: 1.5rem;
+    text-align: left;
+    margin-top: 1.5rem;
+}
+
+.status-banner h3 {
+    color: #FFB74D;
+    font-size: 1.1rem;
+    margin-bottom: 0.5rem;
+}
+
+.status-banner p {
+    font-size: 0.95rem;
+    color: var(--text-secondary);
+    line-height: 1.5;
+    margin-bottom: 1rem;
+}
+
+.steps-box {
+    background: rgba(0, 0, 0, 0.3);
+    padding: 1rem 1.25rem;
+    border-radius: 12px;
+}
+
+.steps-box p {
+    color: var(--text-primary);
+    margin-bottom: 0.5rem;
+}
+
+.steps-box ol {
+    padding-left: 1.25rem;
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+.steps-box code {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 0.1rem 0.4rem;
+    border-radius: 4px;
+    color: #00E5FF;
+}
+
+.footer {
+    text-align: center;
+    margin-top: 2.5rem;
+    color: var(--text-secondary);
+    font-size: 0.85rem;
+}

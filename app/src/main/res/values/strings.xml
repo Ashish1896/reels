@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Reel Counter</string>
+    <string name="accessibility_service_description">Monitors Instagram Reels and YouTube Shorts to count videos watched.</string>
+</resources>
